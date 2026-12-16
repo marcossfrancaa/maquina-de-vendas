@@ -21,11 +21,22 @@ Os números abaixo são **pontos de partida**. Ajuste ao CPA alvo do produto (ve
 
 ## Visualização de colunas (salvar e usar sempre)
 
-Na ordem do funil:
+Na ordem do funil, com **Veiculação** (ativo, pausado, em análise) sempre na primeira coluna, para ver de cara o que está gastando:
 
-Resultados · Custo por resultado · Valor gasto · ROAS (se for venda) · Impressões · Alcance · Frequência · CPM · CTR (link) · CPC (link) · Cliques no link · Visualizações da página de destino · Adições ao carrinho · Finalizações de compra iniciadas · Compras ou cadastros
+Veiculação · Resultados · Custo por resultado · Valor gasto · ROAS (se for venda) · Impressões · Alcance · Frequência · CPM · CTR (link) · CPC (link) · Cliques no link · Visualizações da página de destino · Adições ao carrinho · Finalizações de compra iniciadas · Compras ou cadastros
 
 Para vídeo, acrescente a **taxa de gancho** (reproduções de 3 segundos ÷ impressões, como métrica personalizada) e ThruPlays.
+
+Salve como **uma predefinição só**, com um nome claro, e apague as duplicadas ou antigas parecidas. Com várias quase iguais, cada leitura sai de uma visualização diferente e os números deixam de bater entre os dias.
+
+## Campanha montada por outra pessoa ou pela IA da Meta
+
+Quando a campanha veio de agência, de outro gestor, de um assistente ou da IA da própria Meta (campanhas Advantage+, sugestões automáticas, criação assistida), antes de qualquer outra coisa:
+
+1. Confira a **Veiculação**: se já está ativa e gastando, e quanto já gastou.
+2. Confira se o **evento de otimização** está chegando de verdade (Eventos de teste e a coluna de resultados), e se é o evento certo para o objetivo.
+3. Se está gastando e o evento não chega, recomende pausar na hora e peça o sim do dono. Dinheiro gasto sem evento é dinheiro sem aprendizado.
+4. Só depois revise o resto pelo checklist da Etapa 9: conta, página, público, orçamento, criativos e UTM.
 
 ## Diagnóstico pelo funil
 

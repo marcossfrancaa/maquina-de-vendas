@@ -2,6 +2,13 @@
 
 A versão é a data (ano.mês.dia.número).
 
+## 2026.12.16.5
+- **Pixel em todas as páginas do funil:** cadastro, login, checkout, obrigado e a volta do login social também. Página sem pixel só aparece olhando o código, então a conferência agora é página por página.
+- **Cadastro pelo Google ou outra rede:** o evento de cadastro dispara na volta para o site, uma vez só por conta nova, com o mesmo padrão de `event_id` para deduplicar.
+- **Campanha montada por outra pessoa ou pela IA da Meta:** primeiro conferir se já está ativa e gastando; se o evento de otimização não chega, recomendar pausar e pedir o sim do dono.
+- **Colunas:** Veiculação como primeira coluna e uma predefinição só, sem duplicadas.
+- **Mudança no site:** resumo para o desenvolvedor ou a IA que mexe no código, com o lembrete de sincronizar o código local antes do próximo deploy.
+
 ## 2026.12.16.4
 - **Nome novo: `maquina-de-vendas`** (antes `meta-ads-garimpobot`), porque a skill virou um sistema completo de venda e escala para qualquer produto. Para quem já instalou: troque o nome da pasta da skill para `maquina-de-vendas`. O caso GarimpoBot continua como exemplo.
 - **Criação e validação de produto** (Etapa 0): de onde vem a ideia, filtro com números, validação barata antes de produzir (conversa, lista de espera, pré-venda, semente, teste pequeno), preço, produto físico e categorias reguladas.

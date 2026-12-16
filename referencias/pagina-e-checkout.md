@@ -63,4 +63,5 @@ Confira com um contador ou advogado do país. No Brasil, o Decreto 7.962/2013 ex
 ## 8. Quem faz o quê
 
 - O agente pode escrever a página, montar a estrutura, fazer o código ou preencher o construtor de páginas da pessoa.
+- Quando outra pessoa ou outra IA cuida do código, toda mudança vira um resumo para ela (o que mudou, onde e como testar), com o lembrete de sincronizar o código local antes do próximo deploy.
 - **Publicar a página, ligar domínio, mudar o checkout e cadastrar forma de recebimento esperam o sim do dono**, e o que for dele (login, termos, dados bancários) fica com ele.

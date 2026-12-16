@@ -97,10 +97,12 @@ Detalhes em [`referencias/criativos.md`](referencias/criativos.md).
 
 Detalhes em [`referencias/rastreamento.md`](referencias/rastreamento.md). Sem rastreamento certo, a Meta otimiza no escuro.
 
-- Pixel na página, API de Conversões no servidor quando der, deduplicação com o mesmo nome de evento e o mesmo ID, domínio verificado, eventos automáticos conferidos.
+- Pixel em **todas** as páginas do funil (cadastro, login, checkout, obrigado e a volta do login social também; confira no código), API de Conversões no servidor quando der, deduplicação com o mesmo nome de evento e o mesmo ID, domínio verificado, eventos automáticos conferidos.
+- Cadastro pelo Google ou outra rede também dispara o evento de cadastro, na volta para o site, uma vez só por conta nova.
 - Evento de otimização = o evento mais fundo do funil que tem volume (compra, se vende bastante; senão cadastro, carrinho ou início de checkout).
 - UTM padrão em todo anúncio.
 - Confirme cada evento em **Eventos de teste** com uma visita ou compra de teste real antes de ativar.
+- Depois de qualquer mudança no site, entregue um resumo para o desenvolvedor ou a IA que mexe no código e lembre de sincronizar o código local antes do próximo deploy.
 
 ## Etapa 7. Estrutura do teste
 
@@ -117,8 +119,9 @@ Detalhes em [`referencias/teste-e-escala.md`](referencias/teste-e-escala.md).
 
 Detalhes em [`referencias/teste-e-escala.md`](referencias/teste-e-escala.md).
 
+- **Campanha montada por outra pessoa ou pela IA da Meta:** antes de tudo, confira se já está ativa e gastando. Se o evento de otimização não está chegando, recomende pausar e peça o sim do dono.
 - Mudanças seguem o calendário de otimização da cadeira de tráfego (lances, anúncios, públicos e estrutura, cada um no seu ritmo), salvo emergência.
-- Leitura diária com a mesma visualização de colunas, em relatório curto. Primeiros sinais em 24 a 48 horas, decisão a partir do dia 3.
+- Leitura diária com a mesma visualização de colunas (Veiculação primeiro, uma predefinição só), em relatório curto. Primeiros sinais em 24 a 48 horas, decisão a partir do dia 3.
 - Diagnóstico pelo funil: CPM, CTR, custo por clique, visualização da página, carrinho, checkout, compra. A métrica que quebra mostra se o problema é criativo, página, oferta ou checkout.
 - Regras de corte combinadas antes de ativar (ex.: anúncio que gastou 2 CPAs alvo sem nenhuma conversão sai).
 - Vencedor = CPA abaixo do alvo por 3 dias com volume. Escala vertical em degraus (cerca de 20% a cada 2 a 3 dias) e horizontal (novos criativos do ângulo vencedor, novos públicos, novos países).
@@ -128,7 +131,7 @@ Detalhes em [`referencias/teste-e-escala.md`](referencias/teste-e-escala.md).
 
 ## Etapa 9. Checklist antes de ativar
 
-Conta certa · Página e Instagram certos · objetivo certo · evento certo e testado · deduplicação sem aviso em Diagnósticos · URL e UTM certas na pré-visualização · página no ar, com a promessa do anúncio na primeira tela e rápida no celular · dados obrigatórios da loja na página · checkout testado com compra real · WhatsApp com atendimento pronto, quando o anúncio leva para lá · criativos 9:16 e 4:5 conferidos · textos sem erro no idioma do país · CTA certo · orçamento e país certos · políticas da Meta conferidas ([`referencias/politicas.md`](referencias/politicas.md)) · regras de corte combinadas · tudo pausado até o sim.
+Veiculação conferida (nada ativo gastando sem querer, inclusive campanha montada por outro) · Conta certa · Página e Instagram certos · objetivo certo · pixel em todas as páginas do funil · evento certo e testado, também no cadastro por login social · deduplicação sem aviso em Diagnósticos · URL e UTM certas na pré-visualização · página no ar, com a promessa do anúncio na primeira tela e rápida no celular · dados obrigatórios da loja na página · checkout testado com compra real · WhatsApp com atendimento pronto, quando o anúncio leva para lá · criativos 9:16 e 4:5 conferidos · textos sem erro no idioma do país · CTA certo · orçamento e país certos · políticas da Meta conferidas ([`referencias/politicas.md`](referencias/politicas.md)) · regras de corte combinadas · tudo pausado até o sim.
 
 **Erro conhecido = NÃO ativa.**
 

@@ -6,6 +6,7 @@ Sem rastreamento certo, a Meta otimiza no escuro e a leitura mente. Nada é ativ
 
 - Criar o dataset/pixel no Gerenciador de Eventos, dentro do portfólio, e compartilhar com a conta de anúncios.
 - Pixel no `<head>` de todas as páginas (ou pela integração oficial da plataforma: Shopify, WooCommerce, Hotmart, Kiwify etc.). Confira na documentação da plataforma o que ela já dispara sozinha para não duplicar.
+- **Todas as páginas do funil, sem exceção:** anúncio → página → cadastro ou checkout → obrigado. Página de cadastro, login, checkout e a volta do login social costumam ficar sem pixel, porque são feitas em outro arquivo, em outro modelo de página ou por outra pessoa. Abra o código (ou o construtor) de cada uma e confirme; o Pixel Helper e a aba Eventos de teste mostram o `PageView` em cada passo.
 - Confirmar o disparo sempre pela aba **Eventos de teste** com uma visita real. A tela inicial do Gerenciador de Eventos pode mostrar zero nas primeiras horas mesmo com tudo funcionando.
 
 ### Configurações do conjunto de dados (Gerenciador de Eventos → dataset → Configurações)
@@ -28,6 +29,7 @@ Sem rastreamento certo, a Meta otimiza no escuro e a leitura mente. Nada é ativ
 
 - No `Purchase`, `value` + `currency` são **obrigatórios**. No `Subscribe` e no `StartTrial` são opcionais, mas mande `value`, `currency` e, se tiver, `predicted_ltv`.
 - Dispare a conversão quando ela aconteceu de verdade (pagamento aprovado, cadastro aceito), nunca no clique do botão. Boleto e Pix: muitas plataformas disparam o `Purchase` do navegador quando o pagamento é gerado, e o pagamento real só chega depois, pelo servidor. Confira como a sua plataforma faz, escolha qual dos dois conta como conversão e deixe isso escrito.
+- **Cadastro pelo Google, Apple, Facebook ou outra rede (login social):** a pessoa sai do site e volta já cadastrada, então o evento de cadastro (`CompleteRegistration` ou `Lead`) não dispara no formulário. Dispare na volta para o site, uma vez só, e só quando a conta é nova (quem já tinha conta e só entrou não conta), com o mesmo padrão de `event_id` do cadastro por e-mail para deduplicar com a API de Conversões. Teste os dois caminhos em Eventos de teste.
 - Nunca otimize para um evento que ainda não tem volume.
 
 ## Deduplicação
@@ -55,3 +57,4 @@ Confira na pré-visualização do anúncio se a URL final saiu com os valores pr
 
 - Compare as conversões da Meta com a plataforma de venda ou o banco, todo dia no teste. Diferença grande quer dizer evento disparando errado. Resolva isso antes de qualquer decisão de criativo ou público.
 - Faça uma compra ou cadastro de teste completo depois de qualquer mudança na página ou no checkout.
+- **Depois de qualquer mudança no site** (pixel, evento, página, checkout), entregue um resumo para o desenvolvedor ou a IA que mexe no código: o que mudou, em quais arquivos ou páginas e como testar. E lembre de sincronizar o código local com o que está no ar antes do próximo deploy, para a correção não ser apagada pela versão antiga.
